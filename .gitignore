@@ -1,0 +1,24 @@
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Python / backend
+.venv/
+__pycache__/
+*.pyc
+
+# Env files
+.env
+
+# OS junk
+.DS_Store
+
+# Model artifacts (don’t commit big ML files)
+*.pt
+*.pth
+*.onnx
+models/
+
+# IDE
+.vscode/
